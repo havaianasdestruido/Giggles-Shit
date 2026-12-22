@@ -30,10 +30,10 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Docs live under /<repo>/docs/ in production; Jekyll under /<repo>/.
-  DOCS_BASE_URL: /${{ github.event.repository.name }}/docs/
+  # The custom domain serves the main site at / and the docs under /docs/.
+  DOCS_BASE_URL: /docs/
   # Absolute URL so Docusaurus treats main-site links as external.
-  MAIN_SITE_URL: https://havaianasdestruido.github.io/${{ github.event.repository.name }}/
+  MAIN_SITE_URL: https://pato.is-a.dev/
 
 jobs:
   build:
@@ -63,7 +63,7 @@ jobs:
           bundler-cache: true
 
       - name: Build Jekyll primary site
-        run: bundle exec jekyll build --baseurl "/${{ github.event.repository.name }}"
+        run: bundle exec jekyll build
 
       - name: Merge Docusaurus output into _site/docs
         run: |

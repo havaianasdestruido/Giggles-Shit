@@ -45,5 +45,5 @@ See [Architecture](./reference/architecture.md) for the full breakdown.
 
 :::tip Looking for the main website?
 This site is documentation only, served under `/docs`. Head back to the
-[main website](https://havaianasdestruido.github.io/Giggles-Shit/) for the landing page, feature overview and FAQ.
+[main website](https://pato.is-a.dev/) for the landing page, feature overview and FAQ.
 :::

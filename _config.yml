@@ -8,10 +8,10 @@ title: "Giggles&Shit"
 description: >-
   Giggles&Shit (GAS) is a userscript that adds a custom emoji & image picker
   to GitHub's markdown editors. Simple, zero-permission, meme-powered.
-url: "https://havaianasdestruido.github.io"
+url: "https://pato.is-a.dev"
 
-# baseurl is intentionally empty for local development. The CI workflow
-# builds with --baseurl "/<repo-name>" for GitHub Pages.
+# The site is served from a custom domain at the origin root, so no project
+# path prefix is needed in production or during local development.
 baseurl: ""
 
 markdown: kramdown
