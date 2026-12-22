@@ -16,8 +16,8 @@ simple userscript for custom emojis on github
 
 ## Documentation & website
 
-- **Website:** <https://pato.is-a.dev/> — landing page, features, install guide, FAQ (built with **Jekyll**)
-- **Docs:** <https://pato.is-a.dev/docs/> — full codebase documentation: getting started, usage guides, architecture, function reference, debug API (built with **Docusaurus**, served only under `/docs`)
+- **Website:** <https://pato.is-a.dev/Giggles-Shit/> — landing page, features, install guide, FAQ (built with **Jekyll**)
+- **Docs:** <https://pato.is-a.dev/Giggles-Shit/docs/> — full codebase documentation: getting started, usage guides, architecture, function reference, debug API (built with **Docusaurus**, served at `/Giggles-Shit/docs/`)
 
 ### How the site pipeline works
 
@@ -43,7 +43,7 @@ npm install
 npm start                                  # http://localhost:3000/docs
 
 # combined preview (no Ruby needed: simulates the Jekyll render and
-# merges the Docusaurus build under /docs, like production)
+# merges the Docusaurus build under /docs for local preview (production adds /Giggles-Shit)
 # MAIN_SITE_URL makes the docs' Main site/Features/FAQ links point at the preview
 cd website && MAIN_SITE_URL=http://localhost:3000/ npm run build && cd ..
 node scripts/serve-preview.js              # http://localhost:3000

@@ -44,6 +44,6 @@ See [Architecture](./reference/architecture.md) for the full breakdown.
 - **Hack on it:** [Contributing](./contributing.md)
 
 :::tip Looking for the main website?
-This site is documentation only, served under `/docs`. Head back to the
-[main website](https://pato.is-a.dev/) for the landing page, feature overview and FAQ.
+This site is documentation only, served at `/Giggles-Shit/docs/`. Head back to the
+[main website](https://pato.is-a.dev/Giggles-Shit/) for the landing page, feature overview and FAQ.
 :::
