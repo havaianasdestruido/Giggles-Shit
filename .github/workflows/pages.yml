@@ -4,7 +4,7 @@
 #   1. Docusaurus (source: ./website)  →  website/build
 #   2. Jekyll    (source: repo root)   →  _site
 #   3. Merge: website/build is copied into _site/docs
-#      → Jekyll owns "/", Docusaurus owns "/docs"
+#      → Jekyll + Docusaurus paths retain the Pages project prefix
 #   4. _site is deployed to GitHub Pages.
 #
 # Required repo setting (one-time): Settings → Pages → Source = "GitHub Actions".
@@ -30,10 +30,10 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # The custom domain serves the main site at / and the docs under /docs/.
-  DOCS_BASE_URL: /docs/
+  # Preserve the GitHub Pages project prefix on the custom domain.
+  DOCS_BASE_URL: /${{ github.event.repository.name }}/docs/
   # Absolute URL so Docusaurus treats main-site links as external.
-  MAIN_SITE_URL: https://pato.is-a.dev/
+  MAIN_SITE_URL: https://pato.is-a.dev/${{ github.event.repository.name }}/
 
 jobs:
   build:
@@ -69,6 +69,20 @@ jobs:
         run: |
           rm -rf _site/docs
           cp -r website/build _site/docs
+
+      - name: Combine Jekyll and Docusaurus sitemaps
+        env:
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: |
+          mv _site/sitemap.xml _site/site-sitemap.xml
+          cat > _site/sitemap.xml <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+            <sitemap><loc>https://pato.is-a.dev/${REPO_NAME}/site-sitemap.xml</loc></sitemap>
+            <sitemap><loc>https://pato.is-a.dev/${REPO_NAME}/docs/sitemap.xml</loc></sitemap>
+          </sitemapindex>
+          EOF
+          test -f _site/docs/sitemap.xml
           touch _site/.nojekyll
 
       - name: Upload Pages artifact

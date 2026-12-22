@@ -89,8 +89,8 @@ npm start   # dev server on :3000 with live reload, served under /docs
 ```
 
 …then edit Markdown in `website/docs/`. The site builds in docs-only mode (`routeBasePath: '/'`)
-with `baseUrl: /docs/` — keep internal links relative (e.g. `./api.md`) so they work under any
-deployment prefix. See [Website & docs pipeline](https://github.com/havaianasdestruido/Giggles-Shit#website--documentation)
+with a production `baseUrl` of `/Giggles-Shit/docs/` (local development uses `/docs/`) — keep
+internal links relative (e.g. `./api.md`) so they work under any deployment prefix. See [Website & docs pipeline](https://github.com/havaianasdestruido/Giggles-Shit#website--documentation)
 in the README for how it's deployed.
 
 ## Adding emoji to the media library

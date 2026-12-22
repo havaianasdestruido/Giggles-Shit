@@ -1,15 +1,16 @@
 // @ts-check
 // Docusaurus configuration for the Giggles&Shit documentation.
 //
-// Architecture note: the *primary* website is built with Jekyll and lives at
-// the site root (`/`). Docusaurus ONLY owns the `/docs` subtree — the CI
-// workflow builds this project and copies the output into `<jekyll>/_site/docs`.
+// Architecture note: the *primary* website is built with Jekyll at the
+// artifact root. Docusaurus ONLY owns the `/docs` subtree — the CI
+// workflow builds this project and copies the output into `<jekyll>/_site/docs`. The
+// production URL includes the `/Giggles-Shit/docs/` project prefix.
 //
 // See https://docusaurus.io/docs/api/docusaurus-config for all options.
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
-// Base URL the docs are served from. The custom domain maps the docs to `/docs/`.
+// Docs are served beneath the GitHub Pages project prefix on the custom domain.
 const docsBaseUrl = process.env.DOCS_BASE_URL ?? '/docs/';
 // Where the Jekyll main site lives (navbar "Main site" link, footer site
 // links). Must be an ABSOLUTE URL so Docusaurus treats it as external and

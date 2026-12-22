@@ -1,4 +1,5 @@
-# Jekyll configuration — PRIMARY website (served from the site root "/").
+# Jekyll configuration — PRIMARY website (generated at artifact root; the
+# production Pages project prefix is applied through `baseurl` in CI).
 #
 # The /docs subtree is built separately by Docusaurus (source in ./website)
 # and merged into _site/docs by the GitHub Actions workflow
@@ -19,6 +20,7 @@ permalink: pretty
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Files/folders that belong to the repo or the docs pipeline, not the
 # Jekyll site itself.
