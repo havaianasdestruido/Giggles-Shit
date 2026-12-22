@@ -9,8 +9,7 @@
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
-// Base URL the docs are served from. In production this includes the GitHub
-// Pages project prefix (e.g. `/Giggles-Shit/docs/`); locally it's `/docs/`.
+// Base URL the docs are served from. The custom domain maps the docs to `/docs/`.
 const docsBaseUrl = process.env.DOCS_BASE_URL ?? '/docs/';
 // Where the Jekyll main site lives (navbar "Main site" link, footer site
 // links). Must be an ABSOLUTE URL so Docusaurus treats it as external and
@@ -28,7 +27,7 @@ const config = {
   favicon: 'img/trollge.jpg',
 
   // Production URL of the GitHub Pages site.
-  url: 'https://havaianasdestruido.github.io',
+  url: 'https://pato.is-a.dev',
   baseUrl: docsBaseUrl,
   trailingSlash: true,
 

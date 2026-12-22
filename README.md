@@ -16,8 +16,8 @@ simple userscript for custom emojis on github
 
 ## Documentation & website
 
-- **Website:** <https://havaianasdestruido.github.io/Giggles-Shit/> — landing page, features, install guide, FAQ (built with **Jekyll**)
-- **Docs:** <https://havaianasdestruido.github.io/Giggles-Shit/docs/> — full codebase documentation: getting started, usage guides, architecture, function reference, debug API (built with **Docusaurus**, served only under `/docs`)
+- **Website:** <https://pato.is-a.dev/> — landing page, features, install guide, FAQ (built with **Jekyll**)
+- **Docs:** <https://pato.is-a.dev/docs/> — full codebase documentation: getting started, usage guides, architecture, function reference, debug API (built with **Docusaurus**, served only under `/docs`)
 
 ### How the site pipeline works
 
