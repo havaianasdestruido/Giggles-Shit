@@ -1,5 +1,5 @@
 # Jekyll configuration — PRIMARY website (generated at artifact root; the
-# production Pages project prefix is applied through `baseurl` in CI).
+# production Pages project prefix is set through `baseurl` below).
 #
 # The /docs subtree is built separately by Docusaurus (source in ./website)
 # and merged into _site/docs by the GitHub Actions workflow
@@ -11,9 +11,10 @@ description: >-
   to GitHub's markdown editors. Simple, zero-permission, meme-powered.
 url: "https://pato.is-a.dev"
 
-# The site is served from a custom domain at the origin root, so no project
-# path prefix is needed in production or during local development.
-baseurl: ""
+# Production is served under /Giggles-Shit/ on the custom domain, so baseurl
+# carries that prefix — it is what makes canonical/og:url/sitemap/relative_url
+# include it. Locally, `jekyll serve` therefore serves at /Giggles-Shit/ too.
+baseurl: "/Giggles-Shit"
 
 markdown: kramdown
 permalink: pretty
